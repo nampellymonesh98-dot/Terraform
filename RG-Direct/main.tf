@@ -10,6 +10,6 @@ terraform {
 
 
 resource "azurerm_resource_group" "RG" {
-  name     = "RG-Terraform"
-  location = "eastus"
+  name     = var.resource_group_name
+  location = var.location
 }
