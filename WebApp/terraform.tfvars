@@ -1,2 +1,2 @@
 name     = "Harsha-Terraform"
-location = "eastus"
+location = "centralus"
