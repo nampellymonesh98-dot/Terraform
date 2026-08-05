@@ -1,2 +1,2 @@
-name     = "demo"
+name     = "Harsha-Terraform"
 location = "eastus"
